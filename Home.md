@@ -11,3 +11,4 @@
  - ilość spalonych kalorii na treningu
  - opis i wykonywanie ćwiczeń
 
+W ramach bazy danych korzystamy z FireBase udostępnianej przez Google
